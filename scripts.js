@@ -40,9 +40,16 @@ function sizeBtn() {
     })
 }
 
+function getRandomRgb() {
+    const r = Math.floor(Math.random() * 256);
+    const g = Math.floor(Math.random() * 256);
+    const b = Math.floor(Math.random() * 256);
+    return `rgb(${r}, ${g}, ${b})`;
+}
+
 function addHoverEffect(square) {
     square.addEventListener("mouseover", () => {
-        square.style.backgroundColor = "blue";
+        square.style.backgroundColor = getRandomRgb();
     })
 }
 sizeBtn();
